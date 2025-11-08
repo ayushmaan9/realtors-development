@@ -1,0 +1,188 @@
+/*
+  Rayvaanah Realtors | css/pages/about.css
+  - Styles ONLY for the About Us page.
+*/
+.section-story {
+    padding: var(--space-3xl) 0;
+}
+.story-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-3xl);
+    align-items: center;
+}
+.story-content .section-label {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-lg);
+    background: var(--color-accent);
+    color: var(--color-primary);
+    font-size: var(--fs-caption);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-md);
+}
+.story-content .lead-text {
+    font-size: var(--fs-body-lg);
+    color: var(--color-gray-900);
+    margin-bottom: var(--space-lg);
+}
+.story-visual {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+}
+.story-visual img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+@media (max-width: 992px) {
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.section-services {
+    padding: var(--space-3xl) 0;
+}
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-xl);
+    margin-top: var(--space-2xl);
+}
+.expertise-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 1px solid var(--color-gray-200);
+}
+.expertise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-accent);
+}
+.expertise-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto var(--space-lg);
+}
+.expertise-icon img {
+    width: 100%;
+    height: 100%;
+    filter: invert(16%) sepia(21%) saturate(3533%) hue-rotate(143deg) brightness(97%) contrast(90%); /* Primary Color Tint */
+}
+.expertise-card h3 {
+    margin-bottom: var(--space-md);
+}
+.section-mission-vision {
+    padding: var(--space-3xl) 0;
+    background: var(--color-white);
+}
+.mv-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+}
+.mv-card {
+    background: var(--color-gray-100);
+    padding: var(--space-2xl);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid var(--color-gray-200);
+}
+.mv-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: var(--space-lg);
+}
+.mv-icon img {
+    width: 100%;
+    height: 100%;
+    filter: invert(84%) sepia(26%) saturate(1039%) hue-rotate(349deg) brightness(91%) contrast(90%); /* Gold Color */
+}
+.mv-card h3 {
+    margin-bottom: var(--space-md);
+}
+@media (max-width: 768px) {
+    .mv-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+.section-values {
+    padding: var(--space-3xl) 0;
+}
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+    margin-top: var(--space-2xl);
+}
+.value-card {
+    padding: var(--space-xl);
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-200);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+.value-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+.value-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto var(--space-md);
+}
+.value-icon img {
+    width: 100%;
+    height: 100%;
+    filter: invert(16%) sepia(21%) saturate(3533%) hue-rotate(143deg) brightness(97%) contrast(90%); /* Primary Color Tint */
+}
+.value-card h4 {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-sm);
+}
+.value-card p {
+    color: var(--color-gray-500);
+    font-size: var(--fs-body-sm);
+    line-height: 1.6;
+}
+.section-cta-final {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    padding: var(--space-3xl) 0;
+    text-align: center;
+}
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.cta-content h2 {
+    font-size: var(--fs-h2);
+    color: var(--color-white);
+    margin-bottom: var(--space-md);
+}
+.cta-content p {
+    font-size: var(--fs-body-lg);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-xl);
+}
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+}

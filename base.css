@@ -1,0 +1,60 @@
+/*
+  Rayvaanah Realtors | base.css
+  - Global variables, Font-Face, and CSS Reset.
+*/
+
+:root {
+    /* Brand Kit */
+    --color-primary: #0A4D3C; /* Dark Green */
+    --color-accent: #DDB95C;  /* Gold */
+    --color-white: #FFFFFF;
+    
+    /* Neutrals */
+    --color-black: #1a1a1a;
+    --color-gray-100: #f8f9fa;
+    --color-gray-200: #e9ecef;
+    --color-gray-500: #adb5bd;
+    --color-gray-700: #495057;
+    --color-error: #dc3545;
+
+    /* Typography */
+    --font-display: "Bodoni Moda", serif;
+    --font-body: "Inter", sans-serif;
+    
+    /* Fluid Sizing */
+    --fs-display: clamp(3.4rem, 6vw, 5rem);
+    --fs-h1: clamp(2.8rem, 5vw, 4.2rem);
+    --fs-h2: clamp(2.2rem, 4vw, 3.0rem);
+    --fs-h3: clamp(1.6rem, 2.5vw, 2.0rem);
+    --fs-h4: 1.25rem;
+    
+    /* Layout */
+    --nav-height: 80px;
+    --container-max: 1280px;
+    --space-md: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+    --space-3xl: 5rem;
+    --radius-md: 8px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+    --transition-base: 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    
+    /* Z-index */
+    --z-sticky: 200;
+    --z-fab: 500;
+    --z-modal: 600;
+    --z-loader: 9999;
+}
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--nav-height); }
+body { font-family: var(--font-body); color: var(--color-gray-700); line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--color-primary); line-height: 1.2; font-weight: 700; }
+a { text-decoration: none; color: inherit; transition: color var(--transition-base); }
+.container { max-width: var(--container-max); margin: 0 auto; padding: 0 1.5rem; }
+.text-accent { color: var(--color-accent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }

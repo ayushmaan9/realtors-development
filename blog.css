@@ -1,0 +1,236 @@
+/*
+  Rayvaanah Realtors | css/pages/blog.css
+  - Styles for the blog list and single post pages.
+*/
+.blog-layout {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: var(--space-2xl);
+}
+@media (max-width: 992px) {
+    .blog-layout {
+        grid-template-columns: 1fr;
+    }
+}
+.blog-listings {
+    display: grid;
+    gap: var(--space-2xl);
+}
+.blog-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-gray-200);
+}
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+.blog-card-image {
+    height: 250px;
+    overflow: hidden;
+}
+.blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+.blog-card:hover .blog-card-image img {
+    transform: scale(1.05);
+}
+.blog-card-content {
+    padding: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.blog-card-category {
+    display: inline-block;
+    align-self: flex-start;
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-accent);
+    color: var(--color-primary);
+    font-size: var(--fs-caption);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-md);
+}
+.blog-card-title {
+    font-size: var(--fs-h3);
+    margin-bottom: var(--space-sm);
+}
+.blog-card-title a:hover {
+    color: var(--color-accent);
+}
+.blog-card-excerpt {
+    color: var(--color-gray-500);
+    line-height: 1.7;
+    flex-grow: 1;
+    margin-bottom: var(--space-lg);
+}
+.blog-card-meta {
+    font-size: var(--fs-caption);
+    color: var(--color-gray-500);
+    display: flex;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    border-top: 1px solid var(--color-gray-200);
+    padding-top: var(--space-md);
+}
+.blog-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    position: sticky;
+    top: calc(var(--nav-height) + var(--space-xl));
+    align-self: flex-start;
+}
+@media (max-width: 992px) {
+    .blog-sidebar {
+        grid-row: 1;
+        position: relative;
+        top: 0;
+    }
+}
+.sidebar-widget {
+    background: var(--color-gray-100);
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-200);
+}
+.sidebar-widget h4 {
+    font-size: var(--fs-h4);
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-sm);
+    border-bottom: 2px solid var(--color-accent);
+}
+.sidebar-widget.lead-magnet {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    color: var(--color-white);
+}
+.sidebar-widget.lead-magnet h4 {
+    color: var(--color-white);
+    border-bottom-color: var(--color-white);
+}
+.sidebar-widget.lead-magnet p {
+    color: rgba(255,255,255,0.9);
+    margin-bottom: var(--space-lg);
+}
+.sidebar-widget.lead-magnet input {
+    width: 100%;
+    padding: var(--space-md);
+    border: none;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
+}
+.sidebar-widget.lead-magnet .btn-primary {
+    width: 100%;
+    background: var(--color-white);
+    color: var(--color-primary);
+    border-color: var(--color-white);
+}
+.sidebar-widget.lead-magnet .btn-primary:hover {
+    background: var(--color-gray-200);
+    border-color: var(--color-gray-200);
+}
+.category-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+.category-list a {
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-gray-700);
+    font-weight: 600;
+}
+.category-list a:hover {
+    color: var(--color-primary);
+}
+.category-list span {
+    color: var(--color-gray-500);
+}
+.blog-post-header {
+    margin-bottom: var(--space-xl);
+    text-align: center;
+}
+.blog-post-title {
+    font-size: var(--fs-h1);
+    color: var(--color-primary);
+    margin-bottom: var(--space-md);
+}
+.blog-post-image {
+    margin-bottom: var(--space-xl);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+.blog-post-image img {
+    width: 100%;
+}
+.blog-post-body {
+    font-size: var(--fs-body-lg);
+    line-height: 1.8;
+    color: var(--color-gray-700);
+}
+.blog-post-body .lead-text {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-gray-900);
+    margin-bottom: var(--space-lg);
+}
+.blog-post-body p {
+    margin-bottom: var(--space-lg);
+}
+.blog-post-body h2 {
+    font-size: var(--fs-h2);
+    margin-top: var(--space-2xl);
+    margin-bottom: var(--space-md);
+}
+.blog-post-body ul {
+    list-style-type: disc;
+    padding-left: var(--space-xl);
+    margin-bottom: var(--space-lg);
+}
+.blog-post-body li {
+    margin-bottom: var(--space-sm);
+}
+.blog-post-body blockquote {
+    padding: var(--space-lg);
+    margin: var(--space-xl) 0;
+    background: var(--color-gray-100);
+    border-left: 4px solid var(--color-accent);
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--color-gray-900);
+}
+.blog-author-box {
+    margin-top: var(--space-2xl);
+    padding: var(--space-xl);
+    background: var(--color-gray-100);
+    border-radius: var(--radius-lg);
+    display: flex;
+    gap: var(--space-lg);
+    align-items: center;
+}
+.author-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+.author-info h4 {
+    font-size: var(--fs-h4);
+    margin-bottom: var(--space-sm);
+}
+.author-info p {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-700);
+    line-height: 1.6;
+}

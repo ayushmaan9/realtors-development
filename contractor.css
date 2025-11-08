@@ -1,0 +1,207 @@
+/*
+  Rayvaanah Realtors | css/pages/contractor.css
+  - Styles ONLY for the Construction/Contractor hub page.
+*/
+
+/* --- Hero Certs --- */
+.hero-certs {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    margin-top: var(--space-xl);
+    flex-wrap: wrap;
+}
+.cert-badge {
+    padding: var(--space-sm) var(--space-lg);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-full);
+    color: var(--color-white);
+    font-size: var(--fs-body-sm);
+    font-weight: 600;
+}
+
+/* --- Expertise Grid --- */
+.section-expertise {
+    background: var(--color-white);
+}
+.expertise-grid-con {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+}
+.expertise-card-con {
+    text-align: center;
+    padding: var(--space-xl);
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-200);
+    transition: all var(--transition-base);
+}
+.expertise-card-con:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-accent);
+}
+.expertise-icon-con {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto var(--space-lg);
+    filter: invert(16%) sepia(21%) saturate(3533%) hue-rotate(143deg) brightness(97%) contrast(90%); /* Primary Color */
+}
+.expertise-card-con h3 {
+    font-family: var(--font-body);
+    font-size: var(--fs-h4);
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+.expertise-card-con p {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-500);
+}
+
+/* --- Government Partners --- */
+.section-partners {
+    padding: var(--space-3xl) 0;
+    background: var(--color-gray-100);
+}
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-xl);
+}
+.partner-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    text-align: center;
+    border: 1px solid var(--color-gray-200);
+    transition: all var(--transition-fast);
+}
+.partner-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+.partner-logo {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--space-md);
+    display: block;
+}
+.partner-card p {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-500);
+    line-height: 1.5;
+}
+
+/* --- Landmark Projects --- */
+.section-projects-con {
+    padding: var(--space-3xl) 0;
+    background: var(--color-white);
+}
+.projects-grid-con {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--space-xl);
+}
+.project-card-con {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 1px solid var(--color-gray-200);
+}
+.project-card-con:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+.project-img-con {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.project-content-con {
+    padding: var(--space-lg);
+}
+.project-tag-con {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-accent);
+    color: var(--color-primary);
+    font-size: var(--fs-caption);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-md);
+}
+.project-content-con h3 {
+    font-size: var(--fs-h3);
+    margin-bottom: var(--space-xs);
+}
+.project-content-con p {
+    font-size: var(--fs-body-lg);
+    color: var(--color-gray-500);
+}
+
+/* --- Technology Section --- */
+.section-tech {
+    padding: var(--space-3xl) 0;
+    background: var(--color-gray-100);
+}
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+}
+.tech-card {
+    text-align: center;
+    padding: var(--space-xl);
+}
+.tech-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto var(--space-lg);
+    filter: invert(16%) sepia(21%) saturate(3533%) hue-rotate(143deg) brightness(97%) contrast(90%);
+}
+.tech-card h3 {
+    font-family: var(--font-body);
+    font-size: var(--fs-h4);
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+.tech-card p {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-500);
+}
+
+/* --- Final CTA --- */
+.section-cta-final {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    padding: var(--space-3xl) 0;
+    text-align: center;
+}
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.cta-content h2 {
+    font-size: var(--fs-h2);
+    color: var(--color-white);
+    margin-bottom: var(--space-md);
+}
+.cta-content p {
+    font-size: var(--fs-body-lg);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-xl);
+}
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+}

@@ -1,0 +1,145 @@
+/*
+  Rayvaanah Realtors | css/pages/contact.css
+  - Styles ONLY for the Contact page.
+*/
+
+/* --- Quick Contact --- */
+.quick-contact-banner {
+    padding: var(--space-3xl) 0;
+    background: var(--color-gray-100);
+}
+.quick-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-xl);
+}
+.quick-contact-card {
+    background: var(--color-white);
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-gray-200);
+    transition: all var(--transition-base);
+    text-decoration: none;
+    color: var(--color-gray-700);
+}
+.quick-contact-card:hover {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+.quick-contact-icon {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto var(--space-md);
+    filter: invert(84%) sepia(26%) saturate(1039%) hue-rotate(349deg) brightness(91%) contrast(90%); /* Gold Color */
+}
+.quick-contact-card h3 {
+    margin-bottom: var(--space-sm);
+}
+.contact-value {
+    font-size: var(--fs-body-lg);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-xs);
+}
+.contact-label {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-500);
+}
+
+/* --- Contact Main Section --- */
+.section-contact-main {
+    padding: var(--space-3xl) 0;
+}
+.contact-split {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-3xl);
+}
+@media (max-width: 992px) {
+    .contact-split {
+        grid-template-columns: 1fr;
+    }
+}
+.contact-form-side {
+    background: var(--color-white);
+}
+.form-header {
+    margin-bottom: var(--space-2xl);
+}
+.form-header h2 {
+    margin-bottom: var(--space-sm);
+}
+.form-header p {
+    font-size: var(--fs-body-lg);
+    color: var(--color-gray-500);
+}
+.contact-info-side {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+.info-section {
+    background: var(--color-gray-100);
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-200);
+}
+.info-section h3 {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 2px solid var(--color-accent);
+}
+.office-card {
+    background: var(--color-white);
+    padding: var(--space-lg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+.office-card:not(:last-child) {
+    margin-bottom: var(--space-lg);
+}
+.office-card h4 {
+    font-size: var(--fs-h4);
+    margin-bottom: var(--space-sm);
+}
+.office-address {
+    color: var(--color-gray-700);
+    line-height: 1.7;
+    margin-bottom: var(--space-md);
+    font-style: normal;
+}
+.office-contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+.office-contact a {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-weight: 600;
+}
+.office-contact a svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+.office-hours {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-700);
+    padding-top: var(--space-md);
+    margin-top: var(--space-md);
+    border-top: 1px solid var(--color-gray-200);
+}
+.btn-map {
+    display: inline-block;
+    margin-top: var(--space-md);
+    font-weight: 600;
+}
+.btn-map:hover {
+    transform: translateX(4px);
+}

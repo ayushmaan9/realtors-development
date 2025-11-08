@@ -1,0 +1,39 @@
+# Rayvaanah Realtors - Professional robots.txt
+# Optimized for SEO and Generative Engine Optimization (GEO)
+#
+# This file tells crawlers what they can and cannot access.
+# We explicitly allow all major search and AI crawlers.
+# ---
+
+# 1. Default permissions for ALL crawlers
+User-agent: *
+Allow: /  # Allow all crawlers (including Googlebot) to access everything by default
+
+# 2. Explicitly allow AI/GEO crawlers (This is the GEO part)
+# This signals to AI models that your content is available for use.
+
+User-agent: Google-Extended
+Allow: / # Allows Google's future AI/GEO models
+
+User-agent: GPTBot
+Allow: / # Allows OpenAI (ChatGPT)
+
+User-agent: PerplexityBot
+Allow: / # Allows Perplexity AI
+
+User-agent: anthropic-ai
+Allow: / # Allows Anthropic (Claude)
+
+# 3. Disallow sensitive or unnecessary files & directories
+# We DO NOT block /css/ or /js/ because crawlers need them to render the page.
+
+Disallow: /backend/       # Block your backend API code
+Disallow: /*.json$         # Block any JSON config files
+Disallow: /*.md$          # Block markdown documentation files
+Disallow: /wp-admin/      # Common to block, even if not on WordPress
+Disallow: /_private/      # Block any private folders
+
+# 4. Sitemap Location
+# This is one of the most important lines.
+# It tells all crawlers where to find the map of your website.
+Sitemap: https://rayvaanahrealtors.com/sitemap.xml

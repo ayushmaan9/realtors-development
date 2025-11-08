@@ -1,0 +1,159 @@
+/*
+  Rayvaanah Realtors | css/pages/real-estate.css
+  - Styles for property listing pages
+*/
+
+/* --- Filter Bar --- */
+.portfolio-filter {
+    background: var(--color-gray-100);
+    padding: var(--space-lg) 0;
+    position: sticky;
+    top: var(--nav-height);
+    z-index: calc(var(--z-sticky) - 1);
+    border-bottom: 1px solid var(--color-gray-200);
+}
+.filter-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+.filter-btn {
+    padding: var(--space-sm) var(--space-lg);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-300);
+    border-radius: var(--radius-full);
+    font-size: var(--fs-body-sm);
+    font-weight: 600;
+    color: var(--color-gray-700);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+.filter-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-primary);
+}
+.filter-btn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+    box-shadow: var(--shadow-md);
+}
+
+/* --- Property Listings Grid --- */
+.portfolio-gallery {
+    padding: var(--space-3xl) 0;
+    background: var(--color-white);
+}
+.real-estate-listings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--space-xl);
+}
+.gallery-item {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 1px solid var(--color-gray-200);
+    display: flex;
+    flex-direction: column;
+}
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+.gallery-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+.gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+.gallery-item:hover .gallery-image img {
+    transform: scale(1.05);
+}
+.property-tag {
+    position: absolute;
+    top: var(--space-md);
+    left: var(--space-md);
+    background: var(--color-accent);
+    color: var(--color-primary);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-caption);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.gallery-content {
+    padding: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.project-title {
+    font-size: var(--fs-h3);
+    margin-bottom: var(--space-xs);
+}
+.property-location {
+    font-size: var(--fs-body);
+    color: var(--color-gray-500);
+    margin-bottom: var(--space-sm);
+}
+.property-price {
+    font-size: var(--fs-h4);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--space-md);
+}
+.property-details {
+    display: flex;
+    gap: var(--space-lg);
+    padding: var(--space-md) 0;
+    border-top: 1px solid var(--color-gray-200);
+    margin-bottom: var(--space-lg);
+}
+.detail {
+    display: flex;
+    flex-direction: column;
+}
+.detail-label {
+    font-size: var(--fs-body-sm);
+    color: var(--color-gray-500);
+}
+.gallery-item .btn-primary {
+    width: 100%;
+    margin-top: auto; /* Pushes button to bottom */
+}
+
+/* --- Final CTA --- */
+.section-cta-final {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    padding: var(--space-3xl) 0;
+    text-align: center;
+}
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.cta-content h2 {
+    font-size: var(--fs-h2);
+    color: var(--color-white);
+    margin-bottom: var(--space-md);
+}
+.cta-content p {
+    font-size: var(--fs-body-lg);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-xl);
+}
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+}
